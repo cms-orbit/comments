@@ -135,7 +135,7 @@ trait HasComments
     /**
      * Get comments with pagination.
      */
-    public function getPaginatedComments(int $perPage = null): \Illuminate\Pagination\LengthAwarePaginator
+    public function getPaginatedComments(?int $perPage = null): \Illuminate\Pagination\LengthAwarePaginator
     {
         $configs = static::commentConfigs();
         $perPage = $perPage ?? $configs['display']['per_page'];
